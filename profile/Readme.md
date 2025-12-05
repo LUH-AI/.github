@@ -14,7 +14,7 @@ Our full package overview can be found [here](https://github.com/orgs/LUH-AI/rep
 
 We value open research and publish code corresponding to our papers wherever possible. [Here](https://github.com/orgs/LUH-AI/repositories?q=props.Research:true) is a list of all our research repositories.
 
-If you want to know more, check out our projects on [our website](https://www.ai.uni-hannover.de/en/research)
+If you want to know more, check out our projects on [our website](https://www.ai.uni-hannover.de/en/research).
 
 ## Where Else To Find Us
 
