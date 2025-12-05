@@ -8,11 +8,11 @@ We host projects and research from the chairs for Machine Learning & AutoML ([Pr
 - We're glad to hear your feedback - drop us an issue and help us improve!
 - If you want to contribute, check out our contribution guides for each repo
 
-Our full package overview can be found here: https://github.com/orgs/LUH-AI/repositories?q=props.Packages:true
+Our full package overview can be found [here](https://github.com/orgs/LUH-AI/repositories?q=props.Packages:true).
 
 ## Our Research 
 
-We value open research and publish code corresponding to our papers wherever possible. Here is a list of all our research repositories: https://github.com/orgs/LUH-AI/repositories?q=props.Research:true
+We value open research and publish code corresponding to our papers wherever possible. [Here](https://github.com/orgs/LUH-AI/repositories?q=props.Research:true) is a list of all our research repositories.
 
 If you want to know more, check out our projects on [our website](https://www.ai.uni-hannover.de/en/research)
 
